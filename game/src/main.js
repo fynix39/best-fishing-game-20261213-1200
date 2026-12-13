@@ -5,7 +5,7 @@ import { seedFromQuery } from './rng.js';
 import { SPECIES, UPGRADES } from './data.js';
 import { autopilotInput, autopilotShop, playUntil } from './autopilot.js';
 import { drawScene } from './art.js';
-import { drawTopBar, drawBanner, drawSpots, drawTension, drawDialogue, drawPanel, drawCatchCard, drawLedger, drawFooter } from './hud.js';
+import { drawTopBar, drawBanner, drawSpots, drawTension, drawDialogue, drawPanel, drawCatchCard, drawLedger } from './hud.js';
 import { wakeAudio, playEvent, reelClick } from './audio.js';
 
 const canvas = document.getElementById('sea');
@@ -36,7 +36,7 @@ function poseReelScene() {
   state.bobber = { dist: 0.86, x: 0, y: 0, fly: 1 };
   state.phase = 'reel';
   state.progress = 57;
-  state.tension = tensionLimit(state) * 0.78;
+  state.tension = tensionLimit(state) * 0.84;
   state.surgeState = 'telegraph';
   state.surgeT = 0.5;
   state.banner = 'RAIN SQUALL — rare fish rising over Lantern Shoal!';
@@ -94,7 +94,6 @@ function render(time) {
   drawDialogue(ctx, state);
   drawCatchCard(ctx, state, time);
   drawLedger(ctx, state);
-  drawFooter(ctx, tab);
 }
 
 function frame(now) {

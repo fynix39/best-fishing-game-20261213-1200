@@ -203,8 +203,3 @@ export function drawLedger(ctx, s) {
   text(ctx, verdict, 640, 540, 20, '#2e7a4a', 'center', true);
   text(ctx, 'Press R for a new day (new seed) · ?seed=N replays a day', 640, 582, 16, '#7a6a50', 'center');
 }
-
-export function drawFooter(ctx, tab) {
-  text(ctx, 'C contracts · L log · B shop · 1-4 spots · P autopilot · R new day',
-    476, 714, 14, 'rgba(247,236,212,0.75)', 'center');
-}
