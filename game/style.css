@@ -1,0 +1,28 @@
+/* The harbour page: one canvas, letterboxed, no chrome competing with the water. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d2032; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#harbour { width: min(1280px, 100vw); }
+#sea {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #1d6f8e;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+#howto {
+  color: #b9cbdd;
+  text-align: center;
+  font-size: 15px;
+  margin: 10px 8px 14px;
+}
+#howto b { color: #ffcf3c; }
